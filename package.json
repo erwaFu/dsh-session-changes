@@ -1,0 +1,51 @@
+{
+  "name": "dsh-session-changes",
+  "version": "0.1.0",
+  "description": "Shows the files changed in this conversation as Git-style diffs in the right sidebar.",
+  "type": "module",
+  "license": "MIT",
+  "author": "futao",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "diff"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erwaFu/dsh-session-changes.git"
+  },
+  "homepage": "https://github.com/erwaFu/dsh-session-changes#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

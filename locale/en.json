@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session changes",
+    "description": "Shows every file this conversation changed in the right Sidebar as Git-style unified diffs. Open the right Sidebar's Start tab and choose “Session changes”. Changes are grouped by file and by turn, and the view refreshes when a new turn finishes. It lists only changes recorded while this conversation ran; earlier turns' diffs may disappear after the app restarts."
+  }
+}
