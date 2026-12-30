@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Session changes",
+    "zh": "会话修改"
+  },
+  "description": {
+    "en": "Git-style diffs of the files changed in the current conversation, in the right sidebar.",
+    "zh": "在右侧边栏以 Git 风格展示本对话累计修改的文件与差异。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-changes",
+      "title": {
+        "en": "Session changes",
+        "zh": "会话修改"
+      },
+      "description": {
+        "en": "Shows every file this conversation changed in the right Sidebar as Git-style unified diffs. Open the right Sidebar's Start tab and choose Session changes.",
+        "zh": "在右侧边栏以 Git 风格展示本对话累计修改的文件与差异。打开右侧边栏的“开始”，选择“会话修改”。"
+      },
+      "icon": "icon.svg",
+      "author": "futao",
+      "homepage": "https://github.com/erwaFu/dsh-session-changes#readme",
+      "repository": {
+        "url": "https://github.com/erwaFu/dsh-session-changes"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798638498,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/erwaFu/dsh-session-changes",
+            "commit": "e30881e996c5fa6d2906b1a81c5b4ffe2a79e901"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
